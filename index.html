@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bake melomakarona, Greek Christmas honey cookies with orange, cinnamon, and walnuts.">
+  <meta name="theme-color" content="#f8f3e9">
+  <title>Melomakarona | Christmas Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#ingredients">Skip to the recipe</a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#top">
+        <img src="images/gingerbread-person.png" alt="" width="26" height="32">
+        Christmas Kitchen
+      </a>
+      <nav aria-label="Page sections">
+        <ul class="nav-links">
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#instructions">Instructions</a></li>
+          <li><a class="nav-tip" href="#baking-tip">Baking Tip</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="recipe-title">
+      <img class="hero-photo" src="images/melomakarona.png"
+           alt="Walnut-topped melomakarona on a red-rimmed plate beside Christmas greenery and candlelight."
+           width="1200" height="600" fetchpriority="high">
+      <div class="hero-content">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> A Greek Christmas tradition</p>
+        <h1 id="recipe-title">Melomakarona</h1>
+        <p class="hero-subtitle">Greek Christmas Honey Cookies</p>
+        <p class="hero-description">Orange and cinnamon give these Christmas cookies their fragrance. A dip in honey syrup and a sprinkle of walnuts finish each one.</p>
+      </div>
+    </section>
+
+    <dl class="recipe-stats" aria-label="Recipe at a glance">
+      <div class="stat">
+        <dt><img class="stat-icon" src="images/clock.png" alt="" width="27" height="27">Prep time</dt>
+        <dd>50 min</dd>
+      </div>
+      <div class="stat">
+        <dt><img class="stat-icon" src="images/oven.png" alt="" width="27" height="27">Total baking</dt>
+        <dd>105 min</dd>
+      </div>
+      <div class="stat">
+        <dt><img class="stat-icon" src="images/cutlery.png" alt="" width="27" height="27">Makes</dt>
+        <dd>75–80 cookies</dd>
+      </div>
+    </dl>
+
+    <div class="seasonal-divider" aria-hidden="true">
+      <img src="images/holly.png" alt="" width="180" height="108">
+      <span>✦</span>
+      <img src="images/holly.png" alt="" width="180" height="108">
+    </div>
+
+    <div class="recipe-grid">
+      <section class="ingredients recipe-panel" id="ingredients" aria-labelledby="ingredients-title">
+        <h2 class="recipe-panel-title" id="ingredients-title">
+          <img src="images/bowl.png" alt="" width="28" height="28"> Ingredients
+        </h2>
+        <div class="recipe-panel-body">
+          <p class="section-note">Check off each ingredient as you go.</p>
+          <p id="ingredient-count" role="status" hidden></p>
+
+          <fieldset>
+            <legend>For the syrup</legend>
+            <label><input type="checkbox"><span><strong>500 g</strong> water</span></label>
+            <label><input type="checkbox"><span><strong>800 g</strong> granulated sugar</span></label>
+            <label><input type="checkbox"><span><strong>3</strong> cinnamon sticks</span></label>
+            <label><input type="checkbox"><span><strong>3</strong> whole cloves</span></label>
+            <label><input type="checkbox"><span><strong>1</strong> orange, halved</span></label>
+            <label><input type="checkbox"><span><strong>150 g</strong> honey</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>For the cookies</legend>
+            <label><input type="checkbox"><span><strong>400 g</strong> orange juice</span></label>
+            <label><input type="checkbox"><span><strong>400 g</strong> seed oil, such as sunflower oil</span></label>
+            <label><input type="checkbox"><span><strong>180 g</strong> olive oil</span></label>
+            <label><input type="checkbox"><span><strong>50 g</strong> icing sugar</span></label>
+            <label><input type="checkbox"><span><strong>½ tsp</strong> ground cloves</span></label>
+            <label><input type="checkbox"><span><strong>2–3 tsp</strong> ground cinnamon</span></label>
+            <label><input type="checkbox"><span><strong>¼ tsp</strong> ground nutmeg</span></label>
+            <label><input type="checkbox"><span><strong>1 tsp</strong> baking soda</span></label>
+            <label><input type="checkbox"><span>Zest of <strong>2</strong> oranges</span></label>
+            <label><input type="checkbox"><span><strong>1 kg</strong> all-purpose flour</span></label>
+            <label><input type="checkbox"><span><strong>200 g</strong> fine semolina</span></label>
+          </fieldset>
+
+          <div class="finish-ingredients">
+            <fieldset>
+              <legend>To finish</legend>
+              <label><input type="checkbox"><span>Honey, for drizzling</span></label>
+              <label><input type="checkbox"><span>Finely chopped walnuts</span></label>
+            </fieldset>
+            <img class="cookie-star" src="images/gingerbread-star.png"
+                 alt="" width="236" height="202" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <div>
+        <section class="instructions recipe-panel" id="instructions" aria-labelledby="instructions-title">
+          <h2 class="recipe-panel-title" id="instructions-title">
+            <img src="images/chef-hat.png" alt="" width="28" height="28"> Instructions
+          </h2>
+          <div class="recipe-panel-body">
+            <p class="section-note">Allow 3–4 hours for the syrup to cool. You can make it a day ahead.</p>
+
+            <ol class="steps" role="list">
+              <li>
+                <h3>Make the syrup</h3>
+                <p>Bring the water, sugar, cinnamon sticks, whole cloves, and orange halves to a boil. When the sugar dissolves, take the pan off the heat and stir in the honey. Let the syrup cool completely.</p>
+              </li>
+              <li>
+                <h3>Mix the dough</h3>
+                <p>Heat the oven to <strong>190°C fan</strong> and line a baking tray with parchment. Whisk the juice, oils, icing sugar, ground spices, baking soda, and zest in one bowl. Mix the flour and semolina in another bowl. Pour the wet mixture into the dry ingredients and stir very gently with a serving spoon for 10–15 seconds.</p>
+              </li>
+              <li>
+                <h3>Shape and bake</h3>
+                <p>Shape 30 g portions into ovals about 3–4 cm long. Roll each cookie lightly over a wire skimmer to make the pattern. Bake 16–20 cookies per tray for <strong>20–25 minutes</strong>, until golden and crisp. Expect about 4–5 batches.</p>
+              </li>
+              <li>
+                <h3>Dip in cold syrup</h3>
+                <p>As soon as each tray comes out of the oven, dip the hot cookies in the cold syrup for 10–15 seconds. Lift them out with a slotted spoon and drain on a wire rack.</p>
+              </li>
+              <li>
+                <h3>Finish with honey and walnuts</h3>
+                <p>Arrange the cookies on a platter, drizzle with honey, and scatter the chopped walnuts on top.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <aside class="baking-tip" id="baking-tip" aria-labelledby="tip-title">
+          <img class="tip-mark" src="images/gift.png" alt="" width="90" height="93" loading="lazy">
+          <div>
+            <h2 id="tip-title">Chef’s Tip</h2>
+            <button class="tip-toggle" id="tip-button" type="button" aria-controls="tip-text" aria-expanded="false" hidden>Show Chef’s Tip</button>
+            <p id="tip-text">When you combine the wet and dry ingredients, stir very gently for 10–15 seconds. Overmixing can cause the oil to separate.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p id="contact-note">Class project demo. Sending is disabled.</p>
+
+      <form aria-describedby="contact-note" autocomplete="off">
+        <label for="contact-name">Full Name *</label>
+        <input type="text" id="contact-name" placeholder="Enter your full name" required>
+
+        <label for="contact-subject">Subject *</label>
+        <select id="contact-subject" required>
+          <option value="">Select a subject</option>
+          <option value="recipe">Recipe question</option>
+          <option value="feedback">Website feedback</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="contact-email">Email *</label>
+        <input type="email" id="contact-email" placeholder="Enter your email" required>
+
+        <label for="contact-message">Message *</label>
+        <textarea id="contact-message" rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit" disabled>Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-ornament" aria-hidden="true">
+        <span>✦</span>
+        <img src="images/snowflake.png" alt="" width="148" height="159" loading="lazy">
+        <span>✦</span>
+      </div>
+      <p class="footer-wish">Happy Holidays!</p>
+      <p>Wishing you a warm kitchen and plenty of cookies to share.</p>
+      <p class="recipe-credit">
+        Recipe adapted from Akis Petretzikis.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
